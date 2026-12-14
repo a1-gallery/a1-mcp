@@ -138,6 +138,22 @@ codex mcp add a1 --url https://www.a1.gallery/api/mcp
 }
 ```
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=a1&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.a1.gallery%2Fapi%2Fmcp%22%7D)
+
+Or add it to `.kiro/settings/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "a1": {
+      "url": "https://www.a1.gallery/api/mcp"
+    }
+  }
+}
+```
+
 If A1 saves you a round of screenshots, a ⭐ on this repo helps other designers and developers find it.
 
 ## What you can ask for
