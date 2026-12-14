@@ -82,11 +82,11 @@ OAuth 2.1 with PKCE and dynamic client registration. The client handles it — d
 mint tokens manually and do not ask the user for credentials.
 
 A free A1 account is required. If the user does not have one, send them to
-https://www.a1.gallery/login. Free accounts get 50 tool calls a day.
+https://www.a1.gallery/login. Free accounts get 30 tool calls a week.
 
 ## Troubleshooting
 
 - **401 on every call** — the user is not signed in. Trigger a reconnect so the client
   reruns the OAuth flow.
 - **Server shows zero tools** — the handshake ran unauthenticated. Reconnect and sign in.
-- **Rate limited** — the free tier is 50 tool calls a day. It resets at midnight UTC.
+- **Rate limited** — the free tier is 30 tool calls a week. A1 Pro raises it to 2,000 a day.
